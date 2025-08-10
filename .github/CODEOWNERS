@@ -1,0 +1,11 @@
+# This file defines code ownership for automatic review requests
+# @StephenSchwahn will be automatically requested for review on all PRs
+
+# Global ownership
+* @StephenSchwahn
+
+# Specific ownership for critical files
+/backend/ @StephenSchwahn
+/claude-hook*.py @StephenSchwahn
+/web/monitor.js @StephenSchwahn
+/.github/ @StephenSchwahn
